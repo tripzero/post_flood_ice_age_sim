@@ -1206,3 +1206,7 @@ In Mode A a warmer ocean always means more ice. In Mode B a warmer ocean means
 The current `sweep_results.png` shows the default run's sweep:
 
 ![sweep](sweep_results.png)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
