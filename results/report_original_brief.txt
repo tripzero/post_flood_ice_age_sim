@@ -1,0 +1,201 @@
+================================================================================================
+POST-FLOOD RAPID ICE AGE  |  box-model test of the Oard / Vardiman heat-balance hypothesis
+================================================================================================
+Ocean starts at 30 C, well mixed to 3,700 m; volcanic dimming 25% over land only (tau = 0.29), held 500 yr, then 50-yr e-folding decay; 1,000 years
+
+Control check (today's 18 C ocean, no dimming, coupled model, year 60):
+  ocean 18.0 C | continent -5.0 C (range -21 to 15) | Anatolia 8.0 C (range -5 to 23), 0.45 m/yr | perennial ice 0 m
+  calibrated: air exchange 3.06e+11 kg/s, ocean-box albedo 0.266
+
+COMPARISON
+  Temperature (C) at year                       10      50     100     200     500     700    1000
+  ------------------------------------------------------------------------------------------------
+  Ocean, volume mean                A         28.9    25.1    21.9    18.4    15.6    16.1    16.3
+                                    B         29.4    27.2    24.7    20.5    15.4    15.4    15.6
+  Continent, annual mean            A        -12.6   -12.6   -12.6   -12.6   -12.6    -9.4    -9.4
+                                    B          8.0     3.8    -1.2    -9.4   -15.9   -12.0   -11.7
+  Continent, warmest 5 days         A         -2.1    -2.1    -2.1    -2.1    -2.1     1.2     1.3
+                                    B         24.7    20.8    13.5     0.2    -5.2     0.6     0.7
+  Anatolia, annual mean             A         -2.9    -2.9    -2.9    -2.9    -2.9     7.1     7.2
+                                    B         19.4    16.5    13.2     4.6    -5.7    -3.3     2.8
+  Anatolia, warmest 5 days          A          1.1     1.1     1.1     1.1     1.1    23.2    23.4
+                                    B         27.1    24.3    20.5    16.3     0.1     1.9    19.7
+  Anatolia, coldest 5 days          A         -8.2    -8.2    -8.2    -8.2    -8.2    -5.7    -5.7
+                                    B         11.5     8.2     4.6    -4.1   -12.0   -10.3    -9.5
+
+                                                      Mode A (uncoupled)        Mode B (coupled)
+  ----------------------------------------------------------------------------------------------
+  Year the ocean freezes over                                      never                   never
+  Continental precipitation, yr 1-500 (m/yr)                        0.60                    0.61
+    share falling as snow                                           100%                     82%
+  First year with perennial ice                                        1                     122
+  Ice thickness at year 500 (m)                                      325                     204
+  Ice thickness at year 700 (m)                                      356                     285
+    as share of the 3,000 m target                                   12%                     10%
+  Peak ice thickness (m) [year]                                356 [667]              373 [1000]
+  Year 3,000 m is reached                                          never                   never
+  Sea-level drop at year 500 / 700 (m)                         120 / 131                75 / 105
+
+  Anatolia: years with year-round snow                    598 yr (2-599)        512 yr (315-826)
+  Anatolia: years with summer below 10 C                  598 yr (2-599)        537 yr (290-826)
+
+  Heat ignored by land budget, yr 1 (W/m2 land)                     84.7                     0.0
+    mean over years 1-100                                           48.0                     0.0
+  Energy-budget error, yr 1-100 (W/m2 global)                      -14.0                  +1e-12
+
+WHERE AND WHY THE MODES DIVERGE
+  1. Same moisture, different heat. In years 1-10 the air that carries the snow to the continent
+     also carries 189 W/m2 of heat in Mode A's own moisture flux (sensible + latent). Mode A's
+     land budget counts only 109 W/m2 (what present-day marine air would deliver) and drops
+     the rest; the ocean still pays for it, so that energy leaves the model. Mode B delivers
+     all of what its own (smaller) flux carries: 42 W/m2 sensible plus
+     69 W/m2 latent (L_v on condensation, L_f on freezing).
+  2. Consequence at the surface. The continent is 21 C warmer in Mode B over those years,
+     its warmest days reach 26 C (Mode A: -2 C), and 60% of
+     precipitation falls as rain, so each winter's snow melts.
+  3. Timing. Mode A keeps ice from year 1. Mode B stays ice-free until year 122, when the
+     ocean has cooled to 23.7 C and its heat export no longer offsets the 25% loss of
+     sunlight at that time; after that snow-albedo feedback keeps the continent cold.
+     By year 500 Mode B holds 121 m less ice than Mode A (204 vs 325 m).
+  4. What both modes share. Neither approaches 3,000 m: by year 700 they hold 356 m and
+     285 m (12% and 10%). Growth is limited by moisture supply, about
+     0.60 m/yr averaged over 500 years, because the ocean cools to ~18 C within
+     two centuries and evaporation falls with it.
+
+SENSITIVITY: OCEAN MIXING
+                    ice yr 500 A / B (m)    ice yr 700 A / B (m)    onset yr A / B   surface T yr 100, B
+  well mixed               325 / 204               356 / 285             1 / 122                24.7 C
+  stratified               277 / 271               317 / 336             1 / 5                  17.2 C
+
+REPRODUCING OARD (1990), APPENDIX 1
+  Years to glacial maximum, published / recomputed from his Tables A1.1-A1.3
+  heat transport       -10% sunlight     -25% sunlight     -50% sunlight     -75% sunlight
+  zero                     297 / 297         256 / 256         207 / 207         174 / 174
+  best                     746 / 749         492 / 489         309 / 310         227 / 227
+  present                  811 / 814         566 / 562         370 / 371         278 / 277
+  maximum                1765 / 1780         909 / 899         492 / 493         341 / 339
+  All 16 entries reproduced; largest difference 1.1%.
+  His best case (-25 %, 'best' transport) in W/m2: radiative deficit 124 over the bands
+  poleward of 40 N and 60 S, 59 imported from lower latitudes, ocean losing 22.5.
+
+  His published result vs. this model                       Oard    Mode A    Mode B
+  ----------------------------------------------------------------------------------
+  Ocean temperature at year 500 (C)                           10      15.6      15.4
+  Ocean heat loss, years 1-500 (W/m2 of ocean)              22.5      13.7      14.0
+  Snowfall on his ice-sheet area (m ice/yr)                 1.63      1.56      1.30
+  Mean ice depth on that area at year 500 (m)                813       780       490
+  Ice volume at year 500, share of published                100%       96%       60%
+  Ice left at year 700, share of year 500                     0%      110%      140%
+  'His ice-sheet area' = land north of 40 N plus Antarctica (700 m and 1,200 m published depths),
+  taken as 48 and 14 million km2; his Appendix 2 was not available, so those areas are estimates.
+
+GROWING SEASON: days per year above 5 C, land at or below 1,700 m (Ararat-area mean)
+           |        today        |    A, yr 351-450    |     B, yr 26-75     |    B, yr 351-450    
+  latitude |    0 m  850 m 1700 m|    0 m  850 m 1700 m|    0 m  850 m 1700 m|    0 m  850 m 1700 m
+       0 N |    365    365    365|    365    365    365|    365    365    365|    365    365    332
+      10 N |    365    365    365|    365    365    320|    365    365    365|    365    365    265
+      20 N |    365    365    365|    365    365    240|    365    365    320|    365    358     56
+      30 N |    365    325    250|    365    235      0|    365    365    280|    313      0      0
+      40 N |    270    180    125|    130      0      0|    365    365    365|     40      0      0
+      50 N |    150     95      0|      0      0      0|    365    365    365|      0      0      0
+      60 N |     90      0      0|      0      0      0|    365    365    329|      0      0      0
+      70 N |      0      0      0|      0      0      0|    348    256    144|      0      0      0
+
+  Highest latitude with at least 90 growing days, years 351-450 (range for ventilation x0.7 to x1.4):
+        0 m:  Mode A   45 N (30-45)   Mode B   35 N (30-40)
+      850 m:  Mode A   30 N (20-35)   Mode B   25 N (20-30)
+     1700 m:  Mode A   20 N (10-25)   Mode B   15 N (10-20)
+  Equatorial lowlands, annual mean: 26 C today, 18 C in Mode A and 17 C in Mode B.
+  Anatolia box (main model): 180 days today; Mode A 0 / 0 / 0 / 0 / 0 / 175 / 175; Mode B 365 / 365 / 330 / 145 / 0 / 0 / 125  (years 10/50/100/200/500/700/1000)
+  Ventilation fitted to today's seasons: 7.0 W/m2/K. Control run matches today's annual mean within 1 C at 97% of sites (worst 4.6 C).
+
+SENSITIVITY: SNOW ALBEDO (every entry is Mode A / Mode B)
+  albedo   ice yr 500   ice yr 700  ice yr 1000   Anat. snow   Anat. grow    limit 0 m   lim 1700 m
+    0.65    325 / 204    356 / 285    349 / 373    598 / 512        0 / 0      45 / 35      20 / 15
+    0.55    236 / 135    157 / 121       0 / 22       0 / 82      96 / 34      50 / 45      20 / 15
+    0.45      67 / 28        0 / 0        0 / 0        0 / 0     105 / 89      50 / 50      30 / 25
+  ice in m; 'Anat. snow' = years of year-round snow in the Anatolia box; 'Anat. grow' = its growing days,
+  years 351-450; 'limit' = highest latitude (N) with at least 90 growing days, years 351-450.
+
+SEA LEVEL AND GROWABLE LAND
+  Sea level relative to today (m), year         1    100    200    500    700   1000
+  Mode A                                      +65    +29     +4    -55    -66    -64
+  Mode B                                      +65    +65    +52    -10    -40    -73
+
+  Land at or below 1,700 m with at least 90 growing days, million km2 (today: 101 of 129)
+                     sea level  sea at today  sea from ice   change  coastline  height
+  Mode A, yr 1-25        +59 m          71.1          64.4     -6.8       -7.5    +0.7
+  Mode A, yr 351-450     -37 m          71.6          76.1     +4.5       +5.1    -0.7
+  Mode A, yr 601-700     -66 m          77.9          85.6     +7.7       +9.4    -1.7
+  Mode B, yr 26-75       +65 m         121.7         108.5    -13.1      -13.1    +0.0
+  Mode B, yr 351-450      +9 m          67.8          66.4     -1.4       -1.5    +0.2
+  Mode B, yr 601-700     -34 m          70.1          73.1     +3.1       +3.9    -0.8
+  'coastline' = land flooded or exposed; 'height' = the same land sitting lower or higher above the sea.
+  Reference: 149 million km2 of land today; 15 of it lies below +65 m; a 120 m fall would expose 20 of shelf.
+
+NAMED PLACES: years above the sea, with a growing season, and both
+  Babylon: 32.5 N, 32 m above today's sea level
+  snow albedo mode     above the sea    growing season      both (years)   when first both: mean / warmest / coldest C, days
+  0.65        A              89-1000            1-1000           89-1000                               12 / 20 / 4, 315 days
+  0.65        B             289-1000            1-1000          289-1000                               12 / 20 / 4, 318 days
+  0.55        A              132-796            1-1000           132-796                               12 / 20 / 4, 318 days
+  0.55        B              376-799            1-1000           376-799                               11 / 18 / 3, 288 days
+  0.45        A                never            1-1000             never                                                   -
+  0.45        B                never            1-1000             never                                                   -
+  Control run today at this latitude and height: 19 / 29 / 8 C, 362 growing days (zonal mean, not the real place).
+
+LATENT HEAT SWITCH: what the land air is allowed to receive
+                              continent yr 10  warmest days  ice starts  ice yr 500  ice yr 700  snow share  energy error
+  A: nothing delivered                -12.6 C        -2.1 C           1       325 m       356 m        100%      24.8 W/m2
+  A + latent heat                      -1.0 C        12.6 C          24       270 m       328 m         92%       7.2 W/m2
+  B without latent heat                -6.8 C         0.9 C           1       301 m       357 m         96%      17.0 W/m2
+  B: everything delivered               8.0 C        24.7 C         122       204 m       285 m         82%       0.0 W/m2
+  'energy error' is the largest gap between heat lost by the planet and heat accounted for.
+
+  Latent heat per kg of vapour that condenses and freezes: 2.83 MJ (2.50 condensing + 0.334 freezing).
+  This run, Mode B, years 1-360: 9.70e+25 J released over land, 57 W/m2 of land on average (66 in the first century), for 19 million km3 of ice kept.
+  For the quoted target, 50 million km3 of ice in 360 years: 4.6e+19 kg x 2.83 MJ = 1.3e+26 J,
+  which is 22 W/m2 averaged over the globe, 77 over all land, or 184 over the ice-sheet area alone.
+
+AEROSOL HISTORY: 25% peak dimming over land only, different time courses
+  aerosol history                        mean yr 1-500   ice starts  ocean freezes   ice yr 500   ice yr 700  ice yr 1000
+                                                              A / B          A / B    A / B (m)    A / B (m)    A / B (m)
+  fading from year 0, 200-yr e-folding           9.2%    1 / never  never / never      202 / 0      207 / 0      205 / 0
+  fading from year 0, 100-yr e-folding           5.0%    1 / never  never / never      136 / 0      132 / 0      126 / 0
+  fading from year 0, 50-yr e-folding            2.5%    1 / never  never / never       95 / 0       91 / 0       85 / 0
+  fading from year 0, 400-yr e-folding          14.3%      1 / 213  never / never    272 / 104    307 / 185    333 / 294
+  held 500 yr, then 50-yr decay                 25.0%      1 / 122  never / never    325 / 204    356 / 285    349 / 373
+  held 100 yr, then 50-yr decay                  7.5%    1 / never  never / never      152 / 0      149 / 0      142 / 0
+  eruption every 2 yr, 1-yr clearing            10.8%      1 / 281  never / never     224 / 62    286 / 152    379 / 292
+  eruption every 10 yr, 1-yr clearing            2.5%      1 / 411  never / never       91 / 0      103 / 7     120 / 82
+
+SULTAN & GOLLMER (2023) CONDITIONS: 24 C ocean, constant aerosol taken as 25 % dimming, 360 years
+  Mode B, dimming worldwide:
+    ocean 24 -> -2 C by year 360; it freezes over in year 206
+    high-latitude continent: perennial ice from year 3, 70 m by year 360
+    year-round snow at sea level at every latitude
+    snow line at 0 / 30 N: sea level / sea level  (control run today: 4,500 m / 3,500 m)
+    sea at 70 N in year 360: frozen over
+  Mode B, dimming over land only:
+    ocean 24 -> 16 C by year 360
+    high-latitude continent: perennial ice from year 7, 191 m by year 360
+    year-round snow reaches sea level poleward of 40 N
+    snow line at 0 / 30 N: 2,500 m / 1,000 m  (control run today: 4,500 m / 3,500 m)
+    implied sea-surface temperature at 70 N in year 360: -0.4 C (sea water freezes at -1.8 C)
+
+PARAMETER SWEEP
+  Mode A (uncoupled): ice thickness at year 500 (m), by volcanic dimming
+  ocean T0 |     0%    10%    25%    40%    50%
+      20 C |      0    173    265    264    263
+      25 C |     26    198    293    293    291
+      30 C |     51    225    325    324    322
+      35 C |     78    254    359    358    356
+
+  Mode B (coupled): ice thickness at year 500 (m), by volcanic dimming
+  ocean T0 |     0%    10%    25%    40%    50%
+      20 C |      0    217    265    262    259
+      25 C |      0    110    250    291    293
+      30 C |      0     48    204    269    295
+      35 C |      0     12    166    239    270
+
+Wrote results/original_brief/simulation_results.csv

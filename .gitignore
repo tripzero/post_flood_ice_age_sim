@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# rendered videos (regenerate with animate.py); the .webp previews are kept for the README
+*.mp4
+*.webm
